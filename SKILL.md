@@ -9,7 +9,7 @@ description: >-
 
 # Next.js + Postgres Storefront Blueprint
 
-Drop-in architecture derived from Aurelle: **Next.js 15 App Router + React 19 + TypeScript + Tailwind + Neon/PostgreSQL (`pg`) + S3 (`files-sdk`)**.
+Drop-in architecture derived from Aurelle: **Next.js 15 App Router + React 19 + TypeScript + Tailwind + Neon/PostgreSQL (`pg`) + S3 (`files-sdk`)**. → Read [Tech Stack & Spec](./references/tech-stack-and-spec.md) for the full stack matrix, repository layout, `.env.local` contract, and API/QA specifications.
 
 ## 1. How Data Flows (Unified or Hybrid)
 
